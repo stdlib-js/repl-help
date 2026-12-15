@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-15)
 
 <section class="features">
 
@@ -37,6 +37,7 @@
 
 <details>
 
+-   [`61462dc`](https://github.com/stdlib-js/stdlib/commit/61462dc0c758da95ea63a0eec038197d6a6a9f1b) - **docs:** update REPL namespace documentation [(#17511)](https://github.com/stdlib-js/stdlib/pull/17511) _(by stdlib-bot)_
 -   [`a24bcc7`](https://github.com/stdlib-js/stdlib/commit/a24bcc7852184ddb17f4beb3347bc5b173cb5d75) - **docs:** update REPL namespace documentation [(#17326)](https://github.com/stdlib-js/stdlib/pull/17326) _(by stdlib-bot)_
 -   [`50bc753`](https://github.com/stdlib-js/stdlib/commit/50bc7539fd2c384ffc8d8a9b6ccd51252f0ac9a0) - **docs:** update REPL namespace documentation [(#17286)](https://github.com/stdlib-js/stdlib/pull/17286) _(by stdlib-bot)_
 -   [`ddf5b92`](https://github.com/stdlib-js/stdlib/commit/ddf5b929807e957ff94cc2522308987e06089787) - **docs:** update REPL namespace documentation [(#17063)](https://github.com/stdlib-js/stdlib/pull/17063) _(by stdlib-bot)_
